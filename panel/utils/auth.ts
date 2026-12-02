@@ -1,6 +1,6 @@
 import { betterAuth } from "better-auth";
 import { genericOAuth } from "better-auth/plugins";
-import { createAuthClient } from "better-auth/react";
+
 export const auth = betterAuth({
   plugins: [
     genericOAuth({
@@ -16,4 +16,3 @@ export const auth = betterAuth({
     })
   ]
 });
-export const authClient = createAuthClient();
